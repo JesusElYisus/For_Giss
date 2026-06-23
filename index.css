@@ -1,0 +1,97 @@
+body {
+    background-color: #ffa0ff;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.collapsible {
+    max-width: autos;
+    overflow: hidden;   
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.collapsible input {
+    display: none;
+} 
+
+.collapsible label {
+    position: relative;
+    font-weight: 600px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    display: block;
+    cursor: pointer;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #ff69b4;
+    color: white;
+    border-radius: 5px;
+    z-index: 1 ;
+}
+
+.collapsible input:checked + label::after {
+    transform: rotate(90deg);
+}
+
+.collapsible label:after {
+    content: "";
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 10px;
+    height: 10px;
+    background: url(arrow.svg) no-repeat 0 0;
+    transition: all 0.3s ease;
+
+}
+
+.collapsible-text {
+    max-height: 1px;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background-color: #ffe6f2;
+    padding: 0 10px;
+    border-radius: 5px;
+    line-height: 1.4;
+    top: -100px;
+    opacity: 0.5%; 
+    transition: all 0.3s ease;
+}
+
+.collapsible input:checked ~ .collapsible-text {
+    max-height: 1000px;
+    padding-bottom: 25px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    opacity: 1 ;
+    top: 0 ;
+}
+
+.collapsible-text h2 {
+    margin-top: 10px;
+    padding: 10px;
+    color: rgb(221, 161, 171);
+}
+
+.collapsible label p {
+    padding: 10px;
+    color: #ff85c1;
+
+}
+
+
+.foto {
+    display: flex;
+    margin: 0 auto;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}   
